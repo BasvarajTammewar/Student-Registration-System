@@ -329,9 +329,9 @@ The following features can be considered for future versions:
 
 - **Project**: Student Registration System
 - **Academic Context**: Developed as an individual college Object-Oriented Programming (OOP) practical project.
-- **Developer**: *[Baswaraj Tammewar]*
-- **GitHub**: *[Baswaraj1999](https://github.com/Baswaraj1999)*
-- **Institution**: *[College / University Name]*
+- **Developer**: *[Basvaraj Tammewar]*
+- **GitHub**: *[Basvaraj1999](https://github.com/Basvaraj1999)*
+- **Institution**: *[Zeal Collage of Engineering,Pune]*
 
 ---
 
